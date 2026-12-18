@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --color-bg: #F8F9FC;
+  --color-ink: #0F172A;
+  --color-primary: #4F46E5;
+  --color-success: #10B981;
+  --color-warn: #F59E0B;
+  --color-danger: #E11D48;
+}
+
+body { background: var(--color-bg); color: var(--color-ink); }
+.tnum { font-variant-numeric: tabular-nums; }
